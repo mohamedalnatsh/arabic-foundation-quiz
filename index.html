@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="٩٦ سؤالًا في الإعراب من الحصص الأولى للثامنة، مع إجابات وتتبّع للتقدّم."><title>اختبار الإعراب | دورة التأسيس والتمكين</title>
+<style>html, body, #root { margin: 0; min-height: 100%; }
+body { background: var(--ds-page); }
+.arabq-main { font-family: inherit; }
+.arabq-header {
+    padding: clamp(19px, 4.1vw, 38px);
+    border: 1px solid #dce9e4;
+    border-radius: 18px;
+    background: linear-gradient(132deg, #fbfdfb 0%, #edf6f1 100%);
+}
+.arabq-eyebrow { color: #285646; font-weight: 600; font-size: 12px; line-height: 1.6; }
+.arabq-eyebrow > span { display: inline-block; inline-size: 14px; block-size: 2px; background: #aa691d; margin-inline-end: 6px; vertical-align: middle; }
+.arabq-header h1 { margin-block: 8px 4px; font-weight: 700; line-height: 1.28; font-size: clamp(34px, 5.4vw, 56px); }
+.arabq-header > header { margin-block: 0; padding-block: 0; }
+.arabq-stats { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 16px 13px; }
+.arabq-stats > span { display: inline-flex; gap: 6px; align-items: baseline; border: 1px solid #dce9e4; border-radius: 100px; background: var(--ds-page); padding: 1px 12px; color: var(--ds-ink-2); font-size: 13px; }
+.arabq-stats strong { color: #065f46; font-size: 15px; font-weight: 700; }
+.arabq-guide { color: #394d45; font-size: 14px; line-height: 1.75; }
+.arabq-guide p { margin: 0; }
+.arabq-guide p + p { margin-block-start: 4px; }
+.arabq-layout { display: grid; gap: 20px; align-items: start; margin-block: 22px 26px; }
+.arabq-nav { min-inline-size: 0; padding: 10px; border: 1px solid var(--ds-hairline); border-radius: 14px; }
+.arabq-nav h2 { font-size: 14px; font-weight: 700; line-height: 1.45; margin: 2px 4px 8px; color: var(--ds-ink); }
+.arabq-nav-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+.arabq-nav .arabq-nav-button { justify-content: space-between; gap: 6px; border: 1px solid transparent; background: #f7f7f5; min-inline-size: 0; min-block-size: 44px; width: 100%; border-radius: 8px; padding: 5px 8px; font-size: 13px; line-height: 1.35; white-space: normal; text-align: start; }
+.arabq-nav .arabq-nav-button[aria-pressed='true'] { color: #065f46; border-color: #a8cdbb; background: #e9f5ee; font-weight: 700; }
+.arabq-nav .arabq-nav-button:hover { border-color: #a8cdbb; }
+.arabq-dot { flex: 0 0 6px; block-size: 6px; border-radius: 50%; background: #065f46; }
+.arabq-section { min-inline-size: 0; }
+.arabq-section-head { border-block-end: 1px solid var(--ds-hairline); padding: 2px 0 12px; }
+.arabq-section-kicker { color: #285646; font-weight: 700; font-size: 13px; }
+.arabq-new { margin-inline-start: 9px; padding: 2px 8px; border-radius: 100px; background: #fbefd9; color: #814700; font-size: 11px; }
+.arabq-section-head section, .arabq-section-head h2 { margin: 0; padding: 0; border: 0; }
+.arabq-section-head h2 { font-weight: 700; font-size: clamp(23px, 4vw, 34px); line-height: 1.35; padding-block: 2px 4px; }
+.arabq-instruction { color: var(--ds-ink-2); font-size: 14px; line-height: 1.65; margin: 0; }
+.arabq-range { color: var(--ds-ink-2); font-size: 12px; margin-block-start: 5px; }
+.arabq-item { display: grid; align-items: start; grid-template-columns: 31px minmax(0, 1fr); gap: 9px; padding: 12px 0; border-block-end: 1px solid var(--ds-hairline); }
+.arabq-item:last-child { border-block-end: 0; }
+.arabq-number { display: grid; place-items: center; inline-size: 31px; min-block-size: 30px; border-radius: 7px; background: #eaf3ee; color: #205243; font-weight: 700; font-size: 13px; }
+.arabq-question { color: #065f46; margin: 0; font-weight: 700; font-size: 17px; line-height: 1.75; }
+.arabq-question u { text-decoration-color: #267f65; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.arabq-item .arabq-toggle { gap: 9px; min-block-size: 44px; border: 0; padding: 0; background: transparent; color: var(--ds-ink-2); font-size: 13px; font-weight: 600; }
+.arabq-item .arabq-toggle:hover { color: var(--ds-ink); text-decoration: underline; }
+.arabq-toggle-mark { color: #456457; font-size: 18px; }
+.arabq-nav .arabq-nav-button:focus-visible, .arabq-item .arabq-toggle:focus-visible { outline: 2px solid #065f46; outline-offset: 2px; }
+.arabq-answer { margin-block: 2px 4px; padding: 10px 12px; border-inline-start: 2px solid #83aa9b; border-radius: 8px; background: #f3f5f3; color: var(--ds-ink); }
+.arabq-answer > span { color: var(--ds-ink-2); font-size: 12px; }
+.arabq-answer p { margin: 2px 0 0; font-size: 15px; line-height: 1.75; }
+@media (min-width: 740px) {
+    .arabq-layout { grid-template-columns: 205px minmax(0, 1fr); gap: 29px; margin-block-start: 25px; }
+    .arabq-nav { padding: 12px; }
+    .arabq-nav-list { grid-template-columns: 1fr; }
+    .arabq-nav .arabq-nav-button { padding-inline: 11px; font-size: 14px; }
+    .arabq-item { grid-template-columns: 36px minmax(0, 1fr); gap: 13px; }
+    .arabq-number { inline-size: 36px; }
+    .arabq-question { font-size: 18px; }
+}
+.arabq-instruction, .arabq-range, .arabq-stats > span { color: #55534d; }
+.arabq-section-head h2 { margin-block-end: 8px; }
+.arabq-nav-short { display: none; }
+@media (max-width: 739px) {
+    .arabq-nav-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .arabq-nav .arabq-nav-lesson { justify-content: center; }
+    .arabq-nav-lesson .arabq-nav-full { display: none; }
+    .arabq-nav-lesson .arabq-nav-short { display: inline; font-size: 15px; font-weight: 700; }
+    .arabq-nav-review { grid-column: span 4; }
+    .arabq-nav-end { grid-column: span 2; }
+    .arabq-nav .arabq-nav-button { text-align: center; justify-content: center; }
+    .arabq-nav .arabq-dot { display: none; }
+}
+.arabq-sidebar { display: grid; gap: 9px; min-inline-size: 0; }
+.arabq-progress { padding: 11px 13px; border: 1px solid #cde2d8; border-radius: 14px; background: #f0f8f4; color: #205243; }
+.arabq-progress-line { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; }
+.arabq-progress-line h2 { font-size: 14px; line-height: 1.4; margin: 0; font-weight: 700; }
+.arabq-progress-count { white-space: nowrap; font-variant-numeric: tabular-nums; font-size: 14px; }
+.arabq-progress-count strong { font-weight: 700; font-size: 20px; }
+.arabq-progress progress { appearance: none; display: block; inline-size: 100%; block-size: 5px; margin-block-start: 5px; border: 0; border-radius: 10px; overflow: hidden; background: #d7e9df; accent-color: #065f46; }
+.arabq-progress progress::-webkit-progress-bar { background: #d7e9df; border-radius: 10px; }
+.arabq-progress progress::-webkit-progress-value { background: #065f46; border-radius: 10px; }
+.arabq-progress progress::-moz-progress-bar { background: #065f46; border-radius: 10px; }
+.arabq-save-note { margin: 5px 0 0; color: #394d45; font-size: 11px; line-height: 1.5; }
+.arabq-item-actions { display: flex; align-items: center; flex-wrap: wrap; column-gap: 14px; }
+.arabq-solved-label { display: inline-flex; align-items: center; gap: 6px; position: relative; isolation: isolate; min-block-size: 44px; padding-inline: 9px; font: inherit; font-size: 13px; font-weight: 700; line-height: 1.3; white-space: nowrap; color: #205243; cursor: pointer; }
+.arabq-solved-label::before { content: ''; position: absolute; z-index: -1; inset: 7px 0; border: 1px solid #dce9e4; border-radius: 99px; background: #f8fbf9; }
+.arabq-solved-label:hover::before, .arabq-solved-label:has(:checked)::before { border-color: #a8cdbb; background: #e9f5ee; }
+.arabq-solved-label:has(:disabled) { cursor: wait; }
+.arabq-solved-label:has(:focus-visible)::before { outline: 2px solid #065f46; outline-offset: 2px; }
+.arabq-solved-label input { accent-color: #065f46; margin: 0; inline-size: 16px; block-size: 16px; cursor: inherit; }
+.arabq-solved-label .arabq-hundred { flex: none; color: #a12b32; }
+
+
+:root { --ds-page: #fff; --ds-ink: #282723; --ds-ink-2: #55534d; --ds-hairline: #e9e6df; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f4ee; color: var(--ds-ink); font-family: Arial, "Noto Sans Arabic", sans-serif; line-height: 1.5; }
+.arabq-main { background: #fff; border-radius: 22px; max-inline-size: 1040px; margin: clamp(8px, 3vw, 30px) auto; padding: clamp(12px, 3.2vw, 32px); }
+.arabq-nav-button, .arabq-toggle { display: inline-flex; align-items: center; font: inherit; color: var(--ds-ink); cursor: pointer; }
+.arabq-credit { border-block-start: 1px solid var(--ds-hairline); padding-block-start: 14px; font-size: 13px; color: var(--ds-ink-2); }
+[hidden] { display: none !important; }
+@media (min-width:740px) { .arabq-sidebar { position: sticky; top: 16px; } }
+</style></head><body><main class="arabq-main">
+<header class="arabq-header"><div class="arabq-eyebrow"><span aria-hidden="true"></span> قواعد اللغة العربية · دورة التأسيس والتمكين</div><h1>اختبار الإعراب</h1>
+<div class="arabq-stats" aria-label="ملخّص الاختبار"><span><strong>٨</strong> حصص</span><span><strong>٩٦</strong> سؤالًا</span></div>
+<div class="arabq-guide" aria-label="طريقة توزيع الأسئلة"><p>أسئلة مرتّبة حسب الحصص من الأولى للثامنة، مع تدريب مستقلّ على الإعراب.</p><p>وفي النهاية ١٧ سؤالًا مختلطًا من الحصص الثماني، بينها ٥ من الثامنة موزّعة دون تجميع.</p></div></header>
+<div class="arabq-layout"><aside class="arabq-sidebar" aria-label="التقدّم واختيار الأسئلة"><section class="arabq-progress" aria-labelledby="arabq-progress-title"><div class="arabq-progress-line"><h2 id="arabq-progress-title">الأسئلة المحلولة</h2><span role="status" aria-atomic="true" class="arabq-progress-count"><strong id="solved-count">٠</strong> من ٩٦</span></div><progress id="solved-progress" value="0" max="96" aria-labelledby="arabq-progress-title"></progress><p id="save-note" class="arabq-save-note">يُحفظ تقدّمك على هذا المتصفّح.</p></section>
+<nav aria-labelledby="arabq-nav-title" class="arabq-nav"><h2 id="arabq-nav-title">اختيار الأسئلة</h2><div class="arabq-nav-list"><button type="button" class="arabq-nav-button arabq-nav-lesson" aria-controls="arabq-section-0" data-section="0" aria-pressed="false" aria-label="الحصة الأولى"><span class="arabq-nav-full">الحصة الأولى</span><span class="arabq-nav-short" aria-hidden="true">١</span><span class="arabq-dot" aria-hidden="true" hidden></span></button><button type="button" class="arabq-nav-button arabq-nav-lesson" aria-controls="arabq-section-1" data-section="1" aria-pressed="false" aria-label="الحصة الثانية"><span class="arabq-nav-full">الحصة الثانية</span><span class="arabq-nav-short" aria-hidden="true">٢</span><span class="arabq-dot" aria-hidden="true" hidden></span></button><button type="button" class="arabq-nav-button arabq-nav-lesson" aria-controls="arabq-section-2" data-section="2" aria-pressed="false" aria-label="الحصة الثالثة"><span class="arabq-nav-full">الحصة الثالثة</span><span class="arabq-nav-short" aria-hidden="true">٣</span><span class="arabq-dot" aria-hidden="true" hidden></span></button><button type="button" class="arabq-nav-button arabq-nav-lesson" aria-controls="arabq-section-3" data-section="3" aria-pressed="false" aria-label="الحصة الرابعة"><span class="arabq-nav-full">الحصة الرابعة</span><span class="arabq-nav-short" aria-hidden="true">٤</span><span class="arabq-dot" aria-hidden="true" hidden></span></button><button type="button" class="arabq-nav-button arabq-nav-review" aria-controls="arabq-section-4" data-section="4" aria-pressed="false" aria-label="مراجعة الحصص الأربع الأولى"><span class="arabq-nav-full">مراجعة الحصص الأربع الأولى</span><span class="arabq-dot" aria-hidden="true" hidden></span></button><button type="button" class="arabq-nav-button arabq-nav-lesson" aria-controls="arabq-section-5" data-section="5" aria-pressed="false" aria-label="الحصة الخامسة"><span class="arabq-nav-full">الحصة الخامسة</span><span class="arabq-nav-short" aria-hidden="true">٥</span><span class="arabq-dot" aria-hidden="true" hidden></span></button><button type="button" class="arabq-nav-button arabq-nav-lesson" aria-controls="arabq-section-6" data-section="6" aria-pressed="false" aria-label="الحصة السادسة"><span class="arabq-nav-full">الحصة السادسة</span><span class="arabq-nav-short" aria-hidden="true">٦</span><span class="arabq-dot" aria-hidden="true" hidden></span></button><button type="button" class="arabq-nav-button arabq-nav-lesson" aria-controls="arabq-section-7" data-section="7" aria-pressed="false" aria-label="الحصة السابعة"><span class="arabq-nav-full">الحصة السابعة</span><span class="arabq-nav-short" aria-hidden="true">٧</span><span class="arabq-dot" aria-hidden="true" hidden></span></button><button type="button" class="arabq-nav-button arabq-nav-lesson" aria-controls="arabq-section-8" data-section="8" aria-pressed="true" aria-label="الحصة الثامنة"><span class="arabq-nav-full">الحصة الثامنة</span><span class="arabq-nav-short" aria-hidden="true">٨</span><span class="arabq-dot" aria-hidden="true" ></span></button><button type="button" class="arabq-nav-button arabq-nav-end" aria-controls="arabq-section-9" data-section="9" aria-pressed="false" aria-label="تدريب الإعراب"><span class="arabq-nav-full">تدريب الإعراب</span><span class="arabq-dot" aria-hidden="true" hidden></span></button><button type="button" class="arabq-nav-button arabq-nav-end" aria-controls="arabq-section-10" data-section="10" aria-pressed="false" aria-label="الأسئلة المختلطة"><span class="arabq-nav-full">الأسئلة المختلطة</span><span class="arabq-dot" aria-hidden="true" hidden></span></button></div></nav></aside><div class="arabq-section"><section id="arabq-section-0" class="arabq-section" aria-labelledby="arabq-title-0" hidden>
+<div class="arabq-section-head"><span class="arabq-section-kicker">الحصة الأولى</span>
+<h2 id="arabq-title-0">أقسام الكلمة</h2><p class="arabq-instruction">صنّف الكلمة التي تحتها خط: اسم أم فعل أم حرف، واذكر العلامة.</p><div class="arabq-range">الأسئلة من <bdi>١</bdi> إلى <bdi>٥</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-1">
+<span class="arabq-number" aria-hidden="true">١</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-1"><u>قرأَ</u> الطالبُ الدرسَ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="1" aria-label="حليته، السؤال ١"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١" aria-expanded="false" aria-controls="arabq-a-1" data-answer="1"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-1" class="arabq-answer" hidden><span>الإجابة</span><p>قرأَ: فعل ماضٍ؛ علامته دلالته على حدثٍ في الزمن الماضي وقبوله تاء الفاعل.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-2">
+<span class="arabq-number" aria-hidden="true">٢</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-2"><u>العلمُ</u> نورٌ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="2" aria-label="حليته، السؤال ٢"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢" aria-expanded="false" aria-controls="arabq-a-2" data-answer="2"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-2" class="arabq-answer" hidden><span>الإجابة</span><p>العلمُ: اسم؛ علامته دخول ال التعريف عليه وقبوله الإعراب.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-3">
+<span class="arabq-number" aria-hidden="true">٣</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-3">ذهبَ أحمدُ <u>إلى</u> المدرسةِ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="3" aria-label="حليته، السؤال ٣"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣" aria-expanded="false" aria-controls="arabq-a-3" data-answer="3"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-3" class="arabq-answer" hidden><span>الإجابة</span><p>إلى: حرف جر؛ لا يقبل علامات الاسم ولا علامات الفعل، ويجرّ الاسم بعده.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-4">
+<span class="arabq-number" aria-hidden="true">٤</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-4"><u>سَيَنجحُ</u> المجتهدُ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="4" aria-label="حليته، السؤال ٤"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤" aria-expanded="false" aria-controls="arabq-a-4" data-answer="4"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-4" class="arabq-answer" hidden><span>الإجابة</span><p>سَيَنجحُ: فعل مضارع؛ علامته دلالته على حدثٍ في الزمن الحاضر أو المستقبل وقبوله السين وسوف.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-5">
+<span class="arabq-number" aria-hidden="true">٥</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-5"><u>قد</u> فهمَ الطالبُ الدرسَ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="5" aria-label="حليته، السؤال ٥"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥" aria-expanded="false" aria-controls="arabq-a-5" data-answer="5"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-5" class="arabq-answer" hidden><span>الإجابة</span><p>قد: حرف (حرف تحقيق)؛ لا يقبل علامات الاسم ولا علامات الفعل.</p></div></div></article></div></section><section id="arabq-section-1" class="arabq-section" aria-labelledby="arabq-title-1" hidden>
+<div class="arabq-section-head"><span class="arabq-section-kicker">الحصة الثانية</span>
+<h2 id="arabq-title-1">المبتدأ والخبر</h2><p class="arabq-instruction">أعرب الجمل الآتية إعرابًا كاملًا.</p><div class="arabq-range">الأسئلة من <bdi>٦</bdi> إلى <bdi>١٠</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-6">
+<span class="arabq-number" aria-hidden="true">٦</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-6"><u>العلمُ نورٌ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="6" aria-label="حليته، السؤال ٦"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦" aria-expanded="false" aria-controls="arabq-a-6" data-answer="6"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-6" class="arabq-answer" hidden><span>الإجابة</span><p>العلمُ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة على آخره. نورٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة على آخره.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-7">
+<span class="arabq-number" aria-hidden="true">٧</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-7"><u>المدرسةُ نظيفةٌ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="7" aria-label="حليته، السؤال ٧"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧" aria-expanded="false" aria-controls="arabq-a-7" data-answer="7"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-7" class="arabq-answer" hidden><span>الإجابة</span><p>المدرسةُ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة على آخره. نظيفةٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة على آخره.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-8">
+<span class="arabq-number" aria-hidden="true">٨</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-8"><u>الكتابُ على الطاولةِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="8" aria-label="حليته، السؤال ٨"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨" aria-expanded="false" aria-controls="arabq-a-8" data-answer="8"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-8" class="arabq-answer" hidden><span>الإجابة</span><p>الكتابُ: مبتدأ مرفوع وعلامة رفعه الضمة. على: حرف جر، الطاولةِ: اسم مجرور وعلامة جره الكسرة، وشبه الجملة في محل رفع خبر.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-9">
+<span class="arabq-number" aria-hidden="true">٩</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-9"><u>الطالبُ يقرأُ الدرسَ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="9" aria-label="حليته، السؤال ٩"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٩" aria-expanded="false" aria-controls="arabq-a-9" data-answer="9"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-9" class="arabq-answer" hidden><span>الإجابة</span><p>الطالبُ: مبتدأ مرفوع وعلامة رفعه الضمة. يقرأُ: فعل مضارع مرفوع بالضمة، والجملة الفعلية في محل رفع خبر. الدرسَ: مفعول به منصوب بالفتحة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-10">
+<span class="arabq-number" aria-hidden="true">١٠</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-10"><u>المعلمانِ مخلصانِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="10" aria-label="حليته، السؤال ١٠"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١٠" aria-expanded="false" aria-controls="arabq-a-10" data-answer="10"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-10" class="arabq-answer" hidden><span>الإجابة</span><p>المعلمانِ: مبتدأ مرفوع وعلامة رفعه الألف لأنه مثنى. مخلصانِ: خبر مرفوع وعلامة رفعه الألف لأنه مثنى.</p></div></div></article></div></section><section id="arabq-section-2" class="arabq-section" aria-labelledby="arabq-title-2" hidden>
+<div class="arabq-section-head"><span class="arabq-section-kicker">الحصة الثالثة</span>
+<h2 id="arabq-title-2">كان وإنّ وأخواتهما</h2><p class="arabq-instruction">أعرب الجمل الآتية إعرابًا كاملًا، وانتبه لصور خبر إنّ.</p><div class="arabq-range">الأسئلة من <bdi>١١</bdi> إلى <bdi>١٥</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-11">
+<span class="arabq-number" aria-hidden="true">١١</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-11"><u>كان الجوُّ صحوًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="11" aria-label="حليته، السؤال ١١"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١١" aria-expanded="false" aria-controls="arabq-a-11" data-answer="11"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-11" class="arabq-answer" hidden><span>الإجابة</span><p>كان: فعل ماضٍ ناقص. الجوُّ: اسم كان مرفوع وعلامة رفعه الضمة. صحوًا: خبر كان منصوب وعلامة نصبه الفتحة الظاهرة على آخره.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-12">
+<span class="arabq-number" aria-hidden="true">١٢</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-12"><u>أصبحَ الطالبُ مجتهدًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="12" aria-label="حليته، السؤال ١٢"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١٢" aria-expanded="false" aria-controls="arabq-a-12" data-answer="12"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-12" class="arabq-answer" hidden><span>الإجابة</span><p>أصبحَ: فعل ماضٍ ناقص من أخوات كان. الطالبُ: اسم أصبح مرفوع بالضمة. مجتهدًا: خبر أصبح منصوب بالفتحة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-13">
+<span class="arabq-number" aria-hidden="true">١٣</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-13"><u>إنَّ العلمَ نورٌ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="13" aria-label="حليته، السؤال ١٣"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١٣" aria-expanded="false" aria-controls="arabq-a-13" data-answer="13"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-13" class="arabq-answer" hidden><span>الإجابة</span><p>إنَّ: حرف ناسخ. العلمَ: اسم إنّ منصوب وعلامة نصبه الفتحة. نورٌ: خبر إنّ مرفوع وعلامة رفعه الضمة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-14">
+<span class="arabq-number" aria-hidden="true">١٤</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-14"><u>لعلَّ المعلمَ مخلصٌ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="14" aria-label="حليته، السؤال ١٤"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١٤" aria-expanded="false" aria-controls="arabq-a-14" data-answer="14"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-14" class="arabq-answer" hidden><span>الإجابة</span><p>لعلَّ: حرف ناسخ من أخوات إنّ. المعلمَ: اسم لعلّ منصوب بالفتحة. مخلصٌ: خبر لعلّ مرفوع بالضمة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-15">
+<span class="arabq-number" aria-hidden="true">١٥</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-15"><u>إنَّ المدرسةَ أساسُها النظافةُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="15" aria-label="حليته، السؤال ١٥"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١٥" aria-expanded="false" aria-controls="arabq-a-15" data-answer="15"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-15" class="arabq-answer" hidden><span>الإجابة</span><p>إنَّ: حرف ناسخ. المدرسةَ: اسم إنّ منصوب بالفتحة. أساسُ: مبتدأ مرفوع بالضمة، والهاء ضمير متصل مبني في محل جر بالإضافة. النظافةُ: خبر مرفوع بالضمة، والجملة الاسمية في محل رفع خبر إنّ.</p></div></div></article></div></section><section id="arabq-section-3" class="arabq-section" aria-labelledby="arabq-title-3" hidden>
+<div class="arabq-section-head"><span class="arabq-section-kicker">الحصة الرابعة</span>
+<h2 id="arabq-title-3">الفاعل ونائب الفاعل</h2><p class="arabq-instruction">أعرب الجمل الآتية إعرابًا كاملًا، وحدّد الفاعل أو نائب الفاعل.</p><div class="arabq-range">الأسئلة من <bdi>١٦</bdi> إلى <bdi>٢٠</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-16">
+<span class="arabq-number" aria-hidden="true">١٦</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-16"><u>قرأَ الطالبُ الدرسَ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="16" aria-label="حليته، السؤال ١٦"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١٦" aria-expanded="false" aria-controls="arabq-a-16" data-answer="16"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-16" class="arabq-answer" hidden><span>الإجابة</span><p>قرأَ: فعل ماضٍ مبني على الفتح. الطالبُ: فاعل مرفوع وعلامة رفعه الضمة. الدرسَ: مفعول به منصوب وعلامة نصبه الفتحة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-17">
+<span class="arabq-number" aria-hidden="true">١٧</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-17"><u>فازَ اللاعبونَ بالمباراةِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="17" aria-label="حليته، السؤال ١٧"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١٧" aria-expanded="false" aria-controls="arabq-a-17" data-answer="17"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-17" class="arabq-answer" hidden><span>الإجابة</span><p>فازَ: فعل ماضٍ. اللاعبونَ: فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم. بالمباراةِ: شبه جملة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-18">
+<span class="arabq-number" aria-hidden="true">١٨</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-18"><u>كُتبَ الدرسُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="18" aria-label="حليته، السؤال ١٨"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١٨" aria-expanded="false" aria-controls="arabq-a-18" data-answer="18"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-18" class="arabq-answer" hidden><span>الإجابة</span><p>كُتبَ: فعل ماضٍ مبني للمجهول. الدرسُ: نائب فاعل مرفوع وعلامة رفعه الضمة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-19">
+<span class="arabq-number" aria-hidden="true">١٩</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-19"><u>حُفظتِ القصيدةُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="19" aria-label="حليته، السؤال ١٩"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ١٩" aria-expanded="false" aria-controls="arabq-a-19" data-answer="19"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-19" class="arabq-answer" hidden><span>الإجابة</span><p>حُفظتْ: فعل ماضٍ مبني للمجهول، والتاء تاء التأنيث الساكنة. القصيدةُ: نائب فاعل مرفوع وعلامة رفعه الضمة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-20">
+<span class="arabq-number" aria-hidden="true">٢٠</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-20"><u>أُكرمَ المتفوقانِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="20" aria-label="حليته، السؤال ٢٠"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢٠" aria-expanded="false" aria-controls="arabq-a-20" data-answer="20"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-20" class="arabq-answer" hidden><span>الإجابة</span><p>أُكرمَ: فعل ماضٍ مبني للمجهول. المتفوقانِ: نائب فاعل مرفوع وعلامة رفعه الألف لأنه مثنى.</p></div></div></article></div></section><section id="arabq-section-4" class="arabq-section" aria-labelledby="arabq-title-4" hidden>
+<div class="arabq-section-head"><span class="arabq-section-kicker">مراجعة الحصص الأربع الأولى</span>
+<h2 id="arabq-title-4">أسئلة مخلوطة من الحصص الأربع</h2><p class="arabq-instruction">أسئلة مرتبة بشكل عشوائي بدون ذكر الحصة. حدّد نوع الكلمة أو أعرب الجملة حسب المطلوب منك.</p><div class="arabq-range">الأسئلة من <bdi>٢١</bdi> إلى <bdi>٣٩</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-21">
+<span class="arabq-number" aria-hidden="true">٢١</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-21"><u>الصدقُ منجاةٌ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="21" aria-label="حليته، السؤال ٢١"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢١" aria-expanded="false" aria-controls="arabq-a-21" data-answer="21"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-21" class="arabq-answer" hidden><span>الإجابة</span><p>الصدقُ: مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة. منجاةٌ: خبر مرفوع وعلامة رفعه الضمة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-22">
+<span class="arabq-number" aria-hidden="true">٢٢</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-22">الماءُ <u>في</u> الكوبِ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="22" aria-label="حليته، السؤال ٢٢"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢٢" aria-expanded="false" aria-controls="arabq-a-22" data-answer="22"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-22" class="arabq-answer" hidden><span>الإجابة</span><p>في: حرف جر؛ لا يقبل علامات الاسم ولا الفعل، ويجرّ الاسم بعده.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-23">
+<span class="arabq-number" aria-hidden="true">٢٣</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-23"><u>كانتِ السماءُ صافيةً</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="23" aria-label="حليته، السؤال ٢٣"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢٣" aria-expanded="false" aria-controls="arabq-a-23" data-answer="23"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-23" class="arabq-answer" hidden><span>الإجابة</span><p>كانتْ: فعل ماضٍ ناقص، والتاء تاء التأنيث الساكنة. السماءُ: اسم كان مرفوع بالضمة. صافيةً: خبر كان منصوب وعلامة نصبه الفتحة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-24">
+<span class="arabq-number" aria-hidden="true">٢٤</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-24"><u>فُتحَ البابُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="24" aria-label="حليته، السؤال ٢٤"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢٤" aria-expanded="false" aria-controls="arabq-a-24" data-answer="24"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-24" class="arabq-answer" hidden><span>الإجابة</span><p>فُتحَ: فعل ماضٍ مبني للمجهول. البابُ: نائب فاعل مرفوع وعلامة رفعه الضمة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-25">
+<span class="arabq-number" aria-hidden="true">٢٥</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-25"><u>إنَّ الطالبَ يجتهدُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="25" aria-label="حليته، السؤال ٢٥"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢٥" aria-expanded="false" aria-controls="arabq-a-25" data-answer="25"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-25" class="arabq-answer" hidden><span>الإجابة</span><p>إنَّ: حرف ناسخ. الطالبَ: اسم إنّ منصوب بالفتحة. يجتهدُ: فعل مضارع مرفوع بالضمة، والجملة الفعلية في محل رفع خبر إنّ.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-26">
+<span class="arabq-number" aria-hidden="true">٢٦</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-26"><u>فتحَ الولدُ البابَ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="26" aria-label="حليته، السؤال ٢٦"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢٦" aria-expanded="false" aria-controls="arabq-a-26" data-answer="26"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-26" class="arabq-answer" hidden><span>الإجابة</span><p>فتحَ: فعل ماضٍ مبني على الفتح. الولدُ: فاعل مرفوع بالضمة. البابَ: مفعول به منصوب بالفتحة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-27">
+<span class="arabq-number" aria-hidden="true">٢٧</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-27"><u>الطالبانِ مجتهدانِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="27" aria-label="حليته، السؤال ٢٧"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢٧" aria-expanded="false" aria-controls="arabq-a-27" data-answer="27"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-27" class="arabq-answer" hidden><span>الإجابة</span><p>الطالبانِ: مبتدأ مرفوع وعلامة رفعه الألف لأنه مثنى. مجتهدانِ: خبر مرفوع وعلامة رفعه الألف لأنه مثنى.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-28">
+<span class="arabq-number" aria-hidden="true">٢٨</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-28"><u>لم</u> يذهبْ خالدٌ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="28" aria-label="حليته، السؤال ٢٨"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢٨" aria-expanded="false" aria-controls="arabq-a-28" data-answer="28"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-28" class="arabq-answer" hidden><span>الإجابة</span><p>لم: حرف (حرف نفي وجزم)؛ لا يقبل علامات الاسم ولا الفعل.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-29">
+<span class="arabq-number" aria-hidden="true">٢٩</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-29"><u>ليتَ الشبابَ يعودُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="29" aria-label="حليته، السؤال ٢٩"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٢٩" aria-expanded="false" aria-controls="arabq-a-29" data-answer="29"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-29" class="arabq-answer" hidden><span>الإجابة</span><p>ليتَ: حرف ناسخ من أخوات إنّ. الشبابَ: اسم ليت منصوب بالفتحة. يعودُ: فعل مضارع مرفوع بالضمة، والجملة الفعلية في محل رفع خبر ليت.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-30">
+<span class="arabq-number" aria-hidden="true">٣٠</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-30"><u>أنجزَ المهندسونَ العملَ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="30" aria-label="حليته، السؤال ٣٠"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣٠" aria-expanded="false" aria-controls="arabq-a-30" data-answer="30"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-30" class="arabq-answer" hidden><span>الإجابة</span><p>أنجزَ: فعل ماضٍ. المهندسونَ: فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم. العملَ: مفعول به منصوب بالفتحة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-31">
+<span class="arabq-number" aria-hidden="true">٣١</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-31"><u>ليسَ الكسولُ ناجحًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="31" aria-label="حليته، السؤال ٣١"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣١" aria-expanded="false" aria-controls="arabq-a-31" data-answer="31"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-31" class="arabq-answer" hidden><span>الإجابة</span><p>ليسَ: فعل ماضٍ ناقص. الكسولُ: اسم ليس مرفوع بالضمة. ناجحًا: خبر ليس منصوب بالفتحة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-32">
+<span class="arabq-number" aria-hidden="true">٣٢</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-32">العاملُ <u>يعملُ</u> بجدٍّ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="32" aria-label="حليته، السؤال ٣٢"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣٢" aria-expanded="false" aria-controls="arabq-a-32" data-answer="32"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-32" class="arabq-answer" hidden><span>الإجابة</span><p>يعملُ: فعل مضارع؛ علامته دلالته على حدثٍ في الحاضر أو المستقبل وقبوله السين وسوف.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-33">
+<span class="arabq-number" aria-hidden="true">٣٣</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-33"><u>إنَّ الحقَّ في الكتابِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="33" aria-label="حليته، السؤال ٣٣"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣٣" aria-expanded="false" aria-controls="arabq-a-33" data-answer="33"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-33" class="arabq-answer" hidden><span>الإجابة</span><p>إنَّ: حرف ناسخ. الحقَّ: اسم إنّ منصوب بالفتحة. في: حرف جر، الكتابِ: اسم مجرور بالكسرة، وشبه الجملة في محل رفع خبر إنّ.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-34">
+<span class="arabq-number" aria-hidden="true">٣٤</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-34"><u>المسلمونَ صادقونَ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="34" aria-label="حليته، السؤال ٣٤"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣٤" aria-expanded="false" aria-controls="arabq-a-34" data-answer="34"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-34" class="arabq-answer" hidden><span>الإجابة</span><p>المسلمونَ: مبتدأ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم. صادقونَ: خبر مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-35">
+<span class="arabq-number" aria-hidden="true">٣٥</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-35"><u>يُقرأُ الكتابُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="35" aria-label="حليته، السؤال ٣٥"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣٥" aria-expanded="false" aria-controls="arabq-a-35" data-answer="35"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-35" class="arabq-answer" hidden><span>الإجابة</span><p>يُقرأُ: فعل مضارع مبني للمجهول مرفوع بالضمة. الكتابُ: نائب فاعل مرفوع وعلامة رفعه الضمة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-36">
+<span class="arabq-number" aria-hidden="true">٣٦</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-36"><u>إنَّ المعلمينَ مخلصونَ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="36" aria-label="حليته، السؤال ٣٦"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣٦" aria-expanded="false" aria-controls="arabq-a-36" data-answer="36"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-36" class="arabq-answer" hidden><span>الإجابة</span><p>إنَّ: حرف ناسخ. المعلمينَ: اسم إنّ منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم. مخلصونَ: خبر إنّ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-37">
+<span class="arabq-number" aria-hidden="true">٣٧</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-37"><u>ظلَّ الجوُّ باردًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="37" aria-label="حليته، السؤال ٣٧"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣٧" aria-expanded="false" aria-controls="arabq-a-37" data-answer="37"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-37" class="arabq-answer" hidden><span>الإجابة</span><p>ظلَّ: فعل ماضٍ ناقص من أخوات كان. الجوُّ: اسم ظلّ مرفوع بالضمة. باردًا: خبر ظلّ منصوب بالفتحة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-38">
+<span class="arabq-number" aria-hidden="true">٣٨</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-38"><u>الأستاذُ يشرحُ الدرسَ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="38" aria-label="حليته، السؤال ٣٨"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣٨" aria-expanded="false" aria-controls="arabq-a-38" data-answer="38"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-38" class="arabq-answer" hidden><span>الإجابة</span><p>الأستاذُ: مبتدأ مرفوع بالضمة. يشرحُ: فعل مضارع مرفوع بالضمة، والجملة الفعلية في محل رفع خبر. الدرسَ: مفعول به منصوب بالفتحة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-39">
+<span class="arabq-number" aria-hidden="true">٣٩</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-39"><u>صارَ الماءُ جليدًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="39" aria-label="حليته، السؤال ٣٩"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٣٩" aria-expanded="false" aria-controls="arabq-a-39" data-answer="39"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-39" class="arabq-answer" hidden><span>الإجابة</span><p>صارَ: فعل ماضٍ ناقص من أخوات كان. الماءُ: اسم صار مرفوع بالضمة. جليدًا: خبر صار منصوب بالفتحة.</p></div></div></article></div></section><section id="arabq-section-5" class="arabq-section" aria-labelledby="arabq-title-5" hidden>
+<div class="arabq-section-head"><span class="arabq-section-kicker">الحصة الخامسة</span>
+<h2 id="arabq-title-5">الاسم المنصوب</h2><p class="arabq-instruction">حدّد موقع ما تحته خط وعلامة نصبه. إذا كان مفعولًا مطلقًا، بيّن نوعه.</p><div class="arabq-range">الأسئلة من <bdi>٤٠</bdi> إلى <bdi>٤٦</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-40">
+<span class="arabq-number" aria-hidden="true">٤٠</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-40">إنَّ <u>المعلّماتِ</u> مخلصاتٌ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="40" aria-label="حليته، السؤال ٤٠"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤٠" aria-expanded="false" aria-controls="arabq-a-40" data-answer="40"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-40" class="arabq-answer" hidden><span>الإجابة</span><p>المعلّماتِ: اسم إنّ منصوب، وعلامة نصبه الكسرة نيابةً عن الفتحة لأنه جمع مؤنث سالم.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-41">
+<span class="arabq-number" aria-hidden="true">٤١</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-41">كان الجوُّ <u>معتدلًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="41" aria-label="حليته، السؤال ٤١"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤١" aria-expanded="false" aria-controls="arabq-a-41" data-answer="41"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-41" class="arabq-answer" hidden><span>الإجابة</span><p>معتدلًا: خبر كان منصوب، وعلامة نصبه الفتحة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-42">
+<span class="arabq-number" aria-hidden="true">٤٢</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-42">كرّمَ المديرُ <u>المتفوقَيْنِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="42" aria-label="حليته، السؤال ٤٢"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤٢" aria-expanded="false" aria-controls="arabq-a-42" data-answer="42"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-42" class="arabq-answer" hidden><span>الإجابة</span><p>المتفوقَيْنِ: مفعول به منصوب، وعلامة نصبه الياء لأنه مثنّى.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-43">
+<span class="arabq-number" aria-hidden="true">٤٣</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-43">شجَّعَ المدرّبُ <u>اللاعبِينَ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="43" aria-label="حليته، السؤال ٤٣"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤٣" aria-expanded="false" aria-controls="arabq-a-43" data-answer="43"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-43" class="arabq-answer" hidden><span>الإجابة</span><p>اللاعبِينَ: مفعول به منصوب، وعلامة نصبه الياء لأنه جمع مذكر سالم.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-44">
+<span class="arabq-number" aria-hidden="true">٤٤</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-44">فرحَ الطفلُ <u>فرحًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="44" aria-label="حليته، السؤال ٤٤"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤٤" aria-expanded="false" aria-controls="arabq-a-44" data-answer="44"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-44" class="arabq-answer" hidden><span>الإجابة</span><p>فرحًا: مفعول مطلق منصوب بالفتحة الظاهرة، مؤكِّد للفعل.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-45">
+<span class="arabq-number" aria-hidden="true">٤٥</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-45">قفزَ اللاعبُ <u>قفزتَيْنِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="45" aria-label="حليته، السؤال ٤٥"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤٥" aria-expanded="false" aria-controls="arabq-a-45" data-answer="45"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-45" class="arabq-answer" hidden><span>الإجابة</span><p>قفزتَيْنِ: مفعول مطلق منصوب بالياء لأنه مثنّى، مبيّن للعدد.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-46">
+<span class="arabq-number" aria-hidden="true">٤٦</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-46">قرأَ الطالبُ <u>قراءةً</u> هادئةً.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="46" aria-label="حليته، السؤال ٤٦"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤٦" aria-expanded="false" aria-controls="arabq-a-46" data-answer="46"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-46" class="arabq-answer" hidden><span>الإجابة</span><p>قراءةً: مفعول مطلق منصوب بالفتحة الظاهرة، مبيّن للنوع لأنه موصوف بـ«هادئةً».</p></div></div></article></div></section><section id="arabq-section-6" class="arabq-section" aria-labelledby="arabq-title-6" hidden>
+<div class="arabq-section-head"><span class="arabq-section-kicker">الحصة السادسة</span>
+<h2 id="arabq-title-6">الحال والمنادى</h2><p class="arabq-instruction">إذا كان ما تحته خط حالًا، حدّد صورته وصاحبه. وإذا كان منادًى، حدّد نوعه وإعرابه.</p><div class="arabq-range">الأسئلة من <bdi>٤٧</bdi> إلى <bdi>٥٣</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-47">
+<span class="arabq-number" aria-hidden="true">٤٧</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-47">عادَ المسافرانِ <u>مسرورَيْنِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="47" aria-label="حليته، السؤال ٤٧"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤٧" aria-expanded="false" aria-controls="arabq-a-47" data-answer="47"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-47" class="arabq-answer" hidden><span>الإجابة</span><p>مسرورَيْنِ: حال مفردة (أي ليست جملة ولا شبه جملة)، وصاحبها «المسافرانِ». هي منصوبة بالياء لأنها مثنّى.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-48">
+<span class="arabq-number" aria-hidden="true">٤٨</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-48">أقبلَ الطفلُ <u>ووجهُهُ مبتسمٌ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="48" aria-label="حليته، السؤال ٤٨"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤٨" aria-expanded="false" aria-controls="arabq-a-48" data-answer="48"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-48" class="arabq-answer" hidden><span>الإجابة</span><p>حال جملة اسمية في محل نصب، وصاحبها «الطفلُ». الواو واو الحال، والهاء في «وجهُهُ» تعود على صاحب الحال.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-49">
+<span class="arabq-number" aria-hidden="true">٤٩</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-49">جاءَ الطالبُ <u>يبتسمُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="49" aria-label="حليته، السؤال ٤٩"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٤٩" aria-expanded="false" aria-controls="arabq-a-49" data-answer="49"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-49" class="arabq-answer" hidden><span>الإجابة</span><p>جملة «يبتسمُ» الفعلية في محل نصب حال، وصاحب الحال «الطالبُ». فاعل «يبتسمُ» ضمير مستتر تقديره هو يعود عليه.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-50">
+<span class="arabq-number" aria-hidden="true">٥٠</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-50">شاهدتُ العصفورَ <u>في قفصِهِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="50" aria-label="حليته، السؤال ٥٠"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥٠" aria-expanded="false" aria-controls="arabq-a-50" data-answer="50"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-50" class="arabq-answer" hidden><span>الإجابة</span><p>شبه جملة جار ومجرور في محل نصب حال، وصاحبها «العصفورَ». الحال تبيّن هيئة العصفور عند مشاهدته.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-51">
+<span class="arabq-number" aria-hidden="true">٥١</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-51">رأيتُ القمرَ <u>بينَ السحابِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="51" aria-label="حليته، السؤال ٥١"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥١" aria-expanded="false" aria-controls="arabq-a-51" data-answer="51"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-51" class="arabq-answer" hidden><span>الإجابة</span><p>شبه جملة ظرفية في محل نصب حال، وصاحبها «القمرَ». بينَ: ظرف مكان منصوب بالفتحة وهو مضاف، والسحابِ: مضاف إليه مجرور بالكسرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-52">
+<span class="arabq-number" aria-hidden="true">٥٢</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-52">يا <u>طالبَ العلمِ</u>، اجتهدْ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="52" aria-label="حليته، السؤال ٥٢"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥٢" aria-expanded="false" aria-controls="arabq-a-52" data-answer="52"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-52" class="arabq-answer" hidden><span>الإجابة</span><p>طالبَ: منادى مضاف منصوب بالفتحة الظاهرة، والعلمِ: مضاف إليه مجرور بالكسرة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-53">
+<span class="arabq-number" aria-hidden="true">٥٣</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-53">يا <u>خالدُ</u>، افتحِ البابَ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="53" aria-label="حليته، السؤال ٥٣"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥٣" aria-expanded="false" aria-controls="arabq-a-53" data-answer="53"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-53" class="arabq-answer" hidden><span>الإجابة</span><p>خالدُ: منادى علم مفرد مبني على الضم في محل نصب.</p></div></div></article></div></section><section id="arabq-section-7" class="arabq-section" aria-labelledby="arabq-title-7" hidden>
+<div class="arabq-section-head"><span class="arabq-section-kicker">الحصة السابعة</span>
+<h2 id="arabq-title-7">مراجعة المنادى والتمييز والاسم المجرور</h2><p class="arabq-instruction">بيّن نوع المنادى أو التمييز، أو سبب الجرّ. اذكر العلامة وسببها حيث يلزم.</p><div class="arabq-range">الأسئلة من <bdi>٥٤</bdi> إلى <bdi>٦٠</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-54">
+<span class="arabq-number" aria-hidden="true">٥٤</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-54">ناديتُ طالبًا بعينه: يا <u>طالبُ</u>، انتبهْ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="54" aria-label="حليته، السؤال ٥٤"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥٤" aria-expanded="false" aria-controls="arabq-a-54" data-answer="54"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-54" class="arabq-answer" hidden><span>الإجابة</span><p>طالبُ: منادى نكرة مقصودة، مبني على الضم في محل نصب.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-55">
+<span class="arabq-number" aria-hidden="true">٥٥</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-55">قلتُ لأيّ غافلٍ: يا <u>غافلًا</u>، انتبهْ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="55" aria-label="حليته، السؤال ٥٥"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥٥" aria-expanded="false" aria-controls="arabq-a-55" data-answer="55"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-55" class="arabq-answer" hidden><span>الإجابة</span><p>غافلًا: منادى نكرة غير مقصودة منصوب بالفتحة الظاهرة؛ فالنداء لا يخصّ شخصًا بعينه.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-56">
+<span class="arabq-number" aria-hidden="true">٥٦</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-56">اشتريتُ عشرينَ <u>قلمًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="56" aria-label="حليته، السؤال ٥٦"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥٦" aria-expanded="false" aria-controls="arabq-a-56" data-answer="56"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-56" class="arabq-answer" hidden><span>الإجابة</span><p>قلمًا: تمييز مفرد (تمييز ذات أو ملفوظ) يوضّح المعدود، منصوب بالفتحة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-57">
+<span class="arabq-number" aria-hidden="true">٥٧</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-57">ازدادَ الطالبُ <u>نشاطًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="57" aria-label="حليته، السؤال ٥٧"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥٧" aria-expanded="false" aria-controls="arabq-a-57" data-answer="57"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-57" class="arabq-answer" hidden><span>الإجابة</span><p>نشاطًا: تمييز جملة (ملحوظ) يبيّن جهة الزيادة، منصوب بالفتحة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-58">
+<span class="arabq-number" aria-hidden="true">٥٨</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-58">سلّمتُ على <u>المعلّمَيْنِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="58" aria-label="حليته، السؤال ٥٨"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥٨" aria-expanded="false" aria-controls="arabq-a-58" data-answer="58"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-58" class="arabq-answer" hidden><span>الإجابة</span><p>المعلّمَيْنِ: اسم مجرور بحرف الجر «على»، وعلامة جرّه الياء لأنه مثنّى.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-59">
+<span class="arabq-number" aria-hidden="true">٥٩</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-59">أعجبني شرحُ <u>المعلّمِينَ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="59" aria-label="حليته، السؤال ٥٩"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٥٩" aria-expanded="false" aria-controls="arabq-a-59" data-answer="59"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-59" class="arabq-answer" hidden><span>الإجابة</span><p>المعلّمِينَ: مضاف إليه مجرور، وعلامة جرّه الياء لأنه جمع مذكر سالم. «شرحُ» هو المضاف.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-60">
+<span class="arabq-number" aria-hidden="true">٦٠</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-60">نظرتُ إلى <u>نافذةِ الصفِّ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="60" aria-label="حليته، السؤال ٦٠"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦٠" aria-expanded="false" aria-controls="arabq-a-60" data-answer="60"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-60" class="arabq-answer" hidden><span>الإجابة</span><p>نافذةِ: اسم مجرور بـ«إلى»، وعلامة جرّه الكسرة الظاهرة، وهو مضاف. الصفِّ: مضاف إليه مجرور بالكسرة الظاهرة.</p></div></div></article></div></section><section id="arabq-section-8" class="arabq-section" aria-labelledby="arabq-title-8" >
+<div class="arabq-section-head"><span class="arabq-section-kicker">الحصة الثامنة<span class="arabq-new">جديد</span></span>
+<h2 id="arabq-title-8">التوابع: النعت والعطف</h2><p class="arabq-instruction">أجب عن المطلوب في كل سؤال. في النعت، انتبه إلى صورته، وفي العطف انتبه إلى معنى الحرف وإعراب المعطوف.</p><div class="arabq-range">الأسئلة من <bdi>٦١</bdi> إلى <bdi>٧٢</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-61">
+<span class="arabq-number" aria-hidden="true">٦١</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-61">ما المقصود بـ<u>التوابع</u>؟ اذكر أنواعها الأربعة.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="61" aria-label="حليته، السؤال ٦١"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦١" aria-expanded="false" aria-controls="arabq-a-61" data-answer="61"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-61" class="arabq-answer" hidden><span>الإجابة</span><p>التوابع ألفاظ تتبع ما قبلها في الحالة الإعرابية: الرفع أو النصب أو الجر. أنواعها: النعت، والبدل، والتوكيد، والعطف.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-62">
+<span class="arabq-number" aria-hidden="true">٦٢</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-62">حضرتِ الطالبتانِ <u>المجتهدتانِ</u>. أعرب ما تحته خط.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="62" aria-label="حليته، السؤال ٦٢"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦٢" aria-expanded="false" aria-controls="arabq-a-62" data-answer="62"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-62" class="arabq-answer" hidden><span>الإجابة</span><p>المجتهدتانِ: نعت مفرد مرفوع، وعلامة رفعه الألف لأنه مثنّى. تابع «الطالبتانِ» في الرفع، وطابقه في التعريف والتثنية والتأنيث. والمفرد هنا يعني أنه ليس جملةً ولا شبه جملة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-63">
+<span class="arabq-number" aria-hidden="true">٦٣</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-63">استعرتُ كتابًا <u>مفيدًا</u>. أعرب ما تحته خط.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="63" aria-label="حليته، السؤال ٦٣"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦٣" aria-expanded="false" aria-controls="arabq-a-63" data-answer="63"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-63" class="arabq-answer" hidden><span>الإجابة</span><p>مفيدًا: نعت مفرد منصوب، وعلامة نصبه الفتحة الظاهرة. المنعوت «كتابًا» مفعول به منصوب.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-64">
+<span class="arabq-number" aria-hidden="true">٦٤</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-64">مررتُ بحديقةٍ <u>أزهارُها متفتّحةٌ</u>. حدّد صورة النعت ومحلَّه.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="64" aria-label="حليته، السؤال ٦٤"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦٤" aria-expanded="false" aria-controls="arabq-a-64" data-answer="64"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-64" class="arabq-answer" hidden><span>الإجابة</span><p>«أزهارُها متفتّحةٌ»: جملة اسمية في محل جر نعت لـ«حديقةٍ». «أزهارُها» مبتدأ و«متفتّحةٌ» خبر، والهاء تربط جملة النعت بالمنعوت.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-65">
+<span class="arabq-number" aria-hidden="true">٦٥</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-65">شاهدتُ طائرًا <u>يُحلّقُ</u>. حدّد صورة النعت ومحلَّه.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="65" aria-label="حليته، السؤال ٦٥"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦٥" aria-expanded="false" aria-controls="arabq-a-65" data-answer="65"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-65" class="arabq-answer" hidden><span>الإجابة</span><p>جملة «يُحلّقُ» الفعلية في محل نصب نعت لـ«طائرًا». فاعل «يُحلّقُ» ضمير مستتر تقديره هو يعود على الطائر.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-66">
+<span class="arabq-number" aria-hidden="true">٦٦</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-66">أعجبني خاتمٌ <u>من فضّةٍ</u>. حدّد صورة النعت ومحلَّه.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="66" aria-label="حليته، السؤال ٦٦"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦٦" aria-expanded="false" aria-controls="arabq-a-66" data-answer="66"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-66" class="arabq-answer" hidden><span>الإجابة</span><p>«من فضّةٍ»: شبه جملة من الجار والمجرور في محل رفع نعت لـ«خاتمٌ»، وهو فاعل مرفوع.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-67">
+<span class="arabq-number" aria-hidden="true">٦٧</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-67">وجدتُ صندوقًا <u>تحتَ الدرجِ</u>. إذا كان ما تحته خط يصف الصندوق، فما صورته ومحلُّه؟</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="67" aria-label="حليته، السؤال ٦٧"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦٧" aria-expanded="false" aria-controls="arabq-a-67" data-answer="67"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-67" class="arabq-answer" hidden><span>الإجابة</span><p>«تحتَ الدرجِ»: شبه جملة ظرفية في محل نصب نعت لـ«صندوقًا». «تحتَ» ظرف مكان منصوب وهو مضاف، و«الدرجِ» مضاف إليه مجرور.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-68">
+<span class="arabq-number" aria-hidden="true">٦٨</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-68">وصلَ المديرُ <u>والمعلّمونَ</u>. حدّد حرف العطف ومعناه وأعرب المعطوف.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="68" aria-label="حليته، السؤال ٦٨"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦٨" aria-expanded="false" aria-controls="arabq-a-68" data-answer="68"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-68" class="arabq-answer" hidden><span>الإجابة</span><p>الواو حرف عطف يفيد الجمع والمشاركة ولا يحدّد ترتيب الوصول. «المعلّمونَ» اسم معطوف على «المديرُ» مرفوع، وعلامة رفعه الواو لأنه جمع مذكّر سالم.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-69">
+<span class="arabq-number" aria-hidden="true">٦٩</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-69">دخلَ سامرٌ <u>فخالدٌ</u>. حدّد معنى حرف العطف وأعرب المعطوف.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="69" aria-label="حليته، السؤال ٦٩"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٦٩" aria-expanded="false" aria-controls="arabq-a-69" data-answer="69"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-69" class="arabq-answer" hidden><span>الإجابة</span><p>الفاء حرف عطف يفيد الترتيب والتعقيب: دخل سامر ودخل خالد بعده مباشرةً. «خالدٌ» اسم معطوف على «سامرٌ» مرفوع بالضمة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-70">
+<span class="arabq-number" aria-hidden="true">٧٠</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-70">راجعتُ القاعدةَ <u>ثمَّ الأمثلةَ</u>. حدّد معنى حرف العطف وأعرب المعطوف.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="70" aria-label="حليته، السؤال ٧٠"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧٠" aria-expanded="false" aria-controls="arabq-a-70" data-answer="70"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-70" class="arabq-answer" hidden><span>الإجابة</span><p>«ثمَّ» حرف عطف يفيد الترتيب والتراخي. «الأمثلةَ» اسم معطوف على «القاعدةَ» منصوب، وعلامة نصبه الفتحة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-71">
+<span class="arabq-number" aria-hidden="true">٧١</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-71">قرأتُ قصّةً <u>لا مقالةً</u>. ماذا أفاد حرف العطف؟ أعرب المعطوف.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="71" aria-label="حليته، السؤال ٧١"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧١" aria-expanded="false" aria-controls="arabq-a-71" data-answer="71"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-71" class="arabq-answer" hidden><span>الإجابة</span><p>«لا» حرف عطف أثبت القراءة للقصّة ونفاها عن المقالة. «مقالةً» اسم معطوف على «قصّةً» منصوب، وعلامة نصبه الفتحة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-72">
+<span class="arabq-number" aria-hidden="true">٧٢</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-72">اخترْ قلمًا <u>أو دفترًا</u>. ماذا أفاد حرف العطف؟ أعرب المعطوف.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="72" aria-label="حليته، السؤال ٧٢"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧٢" aria-expanded="false" aria-controls="arabq-a-72" data-answer="72"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-72" class="arabq-answer" hidden><span>الإجابة</span><p>«أو» حرف عطف يفيد التخيير هنا. «دفترًا» اسم معطوف على «قلمًا» منصوب، وعلامة نصبه الفتحة الظاهرة.</p></div></div></article></div></section><section id="arabq-section-9" class="arabq-section" aria-labelledby="arabq-title-9" hidden>
+<div class="arabq-section-head"><span class="arabq-section-kicker">تدريب الإعراب</span>
+<h2 id="arabq-title-9">أعرب ما تحته خط</h2><p class="arabq-instruction">اذكر الموقع الإعرابي والعلامة وسببها. إذا كان المطلوب جملةً أو شبه جملة فاذكر محلّها.</p><div class="arabq-range">الأسئلة من <bdi>٧٣</bdi> إلى <bdi>٧٩</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-73">
+<span class="arabq-number" aria-hidden="true">٧٣</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-73">إنَّ <u>الطالبَيْنِ</u> مجتهدانِ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="73" aria-label="حليته، السؤال ٧٣"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧٣" aria-expanded="false" aria-controls="arabq-a-73" data-answer="73"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-73" class="arabq-answer" hidden><span>الإجابة</span><p>الطالبَيْنِ: اسم إنّ منصوب، وعلامة نصبه الياء لأنه مثنّى.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-74">
+<span class="arabq-number" aria-hidden="true">٧٤</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-74">كرَّمَتِ المدرسةُ <u>المتفوّقاتِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="74" aria-label="حليته، السؤال ٧٤"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧٤" aria-expanded="false" aria-controls="arabq-a-74" data-answer="74"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-74" class="arabq-answer" hidden><span>الإجابة</span><p>المتفوّقاتِ: مفعول به منصوب، وعلامة نصبه الكسرة نيابةً عن الفتحة لأنه جمع مؤنث سالم.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-75">
+<span class="arabq-number" aria-hidden="true">٧٥</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-75">دقَّ الحارسُ البابَ <u>دقّتَيْنِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="75" aria-label="حليته، السؤال ٧٥"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧٥" aria-expanded="false" aria-controls="arabq-a-75" data-answer="75"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-75" class="arabq-answer" hidden><span>الإجابة</span><p>دقّتَيْنِ: مفعول مطلق مبيّن للعدد منصوب، وعلامة نصبه الياء لأنه مثنّى.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-76">
+<span class="arabq-number" aria-hidden="true">٧٦</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-76">جاءَ الصديقُ <u>وهو يضحكُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="76" aria-label="حليته، السؤال ٧٦"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧٦" aria-expanded="false" aria-controls="arabq-a-76" data-answer="76"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-76" class="arabq-answer" hidden><span>الإجابة</span><p>الواو: واو الحال. هو: ضمير منفصل مبني في محل رفع مبتدأ. يضحكُ: فعل مضارع مرفوع بالضمة، وفاعله ضمير مستتر تقديره هو. جملة «يضحكُ» في محل رفع خبر، وجملة «هو يضحكُ» في محل نصب حال.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-77">
+<span class="arabq-number" aria-hidden="true">٧٧</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-77">يا <u>حريصًا على وقتِهِ</u>، واصلْ اجتهادَكَ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="77" aria-label="حليته، السؤال ٧٧"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧٧" aria-expanded="false" aria-controls="arabq-a-77" data-answer="77"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-77" class="arabq-answer" hidden><span>الإجابة</span><p>حريصًا: منادى شبيه بالمضاف منصوب بالفتحة الظاهرة. على: حرف جر. وقتِ: اسم مجرور بالكسرة وهو مضاف، والهاء ضمير متصل في محل جر مضاف إليه. الجار والمجرور متعلّقان بـ«حريصًا».</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-78">
+<span class="arabq-number" aria-hidden="true">٧٨</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-78">أنا أكثرُ منكَ <u>خبرةً</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="78" aria-label="حليته، السؤال ٧٨"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧٨" aria-expanded="false" aria-controls="arabq-a-78" data-answer="78"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-78" class="arabq-answer" hidden><span>الإجابة</span><p>خبرةً: تمييز جملة منصوب، وعلامة نصبه الفتحة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-79">
+<span class="arabq-number" aria-hidden="true">٧٩</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-79">حفظتُ كتابَ<u>هُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="79" aria-label="حليته، السؤال ٧٩"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٧٩" aria-expanded="false" aria-controls="arabq-a-79" data-answer="79"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-79" class="arabq-answer" hidden><span>الإجابة</span><p>الهاء: ضمير متصل مبني في محل جر مضاف إليه. «كتابَ» هو المضاف.</p></div></div></article></div></section><section id="arabq-section-10" class="arabq-section" aria-labelledby="arabq-title-10" hidden>
+<div class="arabq-section-head"><span class="arabq-section-kicker">الأسئلة المختلطة</span>
+<h2 id="arabq-title-10">أسئلة مختلطة من الحصص الثماني</h2><p class="arabq-instruction">أعرب ما تحته خطّ، أو أجب عن المطلوب المكتوب مع السؤال. لن تجد اسم الحصّة بجانب السؤال.</p><div class="arabq-range">الأسئلة من <bdi>٨٠</bdi> إلى <bdi>٩٦</bdi></div></div>
+<div class="arabq-items"><article class="arabq-item" aria-labelledby="arabq-q-80">
+<span class="arabq-number" aria-hidden="true">٨٠</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-80">اشتدَّ البردُ قُبيلَ <u>الفجرِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="80" aria-label="حليته، السؤال ٨٠"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨٠" aria-expanded="false" aria-controls="arabq-a-80" data-answer="80"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-80" class="arabq-answer" hidden><span>الإجابة</span><p>الفجرِ: مضاف إليه مجرور وعلامة جرّه الكسرة الظاهرة. «قُبيلَ» هو المضاف، وإعرابه ظرف زمان منصوب.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-81">
+<span class="arabq-number" aria-hidden="true">٨١</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-81">استمعتُ إلى شرحٍ <u>واضحٍ</u>. أعرب ما تحته خط.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="81" aria-label="حليته، السؤال ٨١"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨١" aria-expanded="false" aria-controls="arabq-a-81" data-answer="81"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-81" class="arabq-answer" hidden><span>الإجابة</span><p>واضحٍ: نعت مفرد مجرور، وعلامة جرّه الكسرة الظاهرة. المنعوت «شرحٍ» مجرور بحرف الجر «إلى».</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-82">
+<span class="arabq-number" aria-hidden="true">٨٢</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-82"><u>نُشِرَتِ</u> القصيدةُ. حدّد نوع الكلمة.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="82" aria-label="حليته، السؤال ٨٢"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨٢" aria-expanded="false" aria-controls="arabq-a-82" data-answer="82"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-82" class="arabq-answer" hidden><span>الإجابة</span><p>نُشِرَتِ: فعل ماضٍ مبني للمجهول. التاء تاء التأنيث الساكنة، وحُرّكت بالكسر في الوصل لالتقاء الساكنين.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-83">
+<span class="arabq-number" aria-hidden="true">٨٣</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-83">عادَ المتسابقُ <u>يلهثُ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="83" aria-label="حليته، السؤال ٨٣"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨٣" aria-expanded="false" aria-controls="arabq-a-83" data-answer="83"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-83" class="arabq-answer" hidden><span>الإجابة</span><p>يلهثُ: فعل مضارع مرفوع بالضمة، وفاعله ضمير مستتر تقديره هو. الجملة الفعلية في محل نصب حال، وصاحبها «المتسابقُ».</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-84">
+<span class="arabq-number" aria-hidden="true">٨٤</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-84">سلّمتُ على الطالباتِ <u>والطالبَيْنِ</u>. أعرب ما تحته خط.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="84" aria-label="حليته، السؤال ٨٤"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨٤" aria-expanded="false" aria-controls="arabq-a-84" data-answer="84"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-84" class="arabq-answer" hidden><span>الإجابة</span><p>الواو: حرف عطف يفيد الجمع والمشاركة. «الطالبَيْنِ»: اسم معطوف على «الطالباتِ» مجرور، وعلامة جرّه الياء لأنه مثنّى. اتفق الاسمان في الجرّ مع اختلاف علامته.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-85">
+<span class="arabq-number" aria-hidden="true">٨٥</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-85">كان الطريقُ <u>مزدحمًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="85" aria-label="حليته، السؤال ٨٥"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨٥" aria-expanded="false" aria-controls="arabq-a-85" data-answer="85"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-85" class="arabq-answer" hidden><span>الإجابة</span><p>مزدحمًا: خبر كان منصوب، وعلامة نصبه الفتحة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-86">
+<span class="arabq-number" aria-hidden="true">٨٦</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-86">اشتريتُ خمسةَ عشرَ <u>دفترًا</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="86" aria-label="حليته، السؤال ٨٦"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨٦" aria-expanded="false" aria-controls="arabq-a-86" data-answer="86"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-86" class="arabq-answer" hidden><span>الإجابة</span><p>دفترًا: تمييز مفرد (تمييز عدد) منصوب، وعلامة نصبه الفتحة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-87">
+<span class="arabq-number" aria-hidden="true">٨٧</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-87">الزهرتانِ <u>جميلتانِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="87" aria-label="حليته، السؤال ٨٧"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨٧" aria-expanded="false" aria-controls="arabq-a-87" data-answer="87"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-87" class="arabq-answer" hidden><span>الإجابة</span><p>جميلتانِ: خبر مرفوع، وعلامة رفعه الألف لأنه مثنّى.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-88">
+<span class="arabq-number" aria-hidden="true">٨٨</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-88">يا <u>قارئَ</u> القصةِ، تمهّلْ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="88" aria-label="حليته، السؤال ٨٨"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨٨" aria-expanded="false" aria-controls="arabq-a-88" data-answer="88"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-88" class="arabq-answer" hidden><span>الإجابة</span><p>قارئَ: منادى مضاف منصوب، وعلامة نصبه الفتحة الظاهرة. «القصةِ» مضاف إليه مجرور.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-89">
+<span class="arabq-number" aria-hidden="true">٨٩</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-89">حضرَ طالبٌ <u>يبتسمُ</u>. ما المحلّ الإعرابي لما تحته خطّ؟</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="89" aria-label="حليته، السؤال ٨٩"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٨٩" aria-expanded="false" aria-controls="arabq-a-89" data-answer="89"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-89" class="arabq-answer" hidden><span>الإجابة</span><p>الجملة الفعلية «يبتسمُ» في محلّ رفع نعت لـ«طالبٌ»، وهو نكرة مرفوعة. فاعل «يبتسمُ» ضمير مستتر تقديره هو.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-90">
+<span class="arabq-number" aria-hidden="true">٩٠</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-90">زُرِعَتِ <u>الشجرتانِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="90" aria-label="حليته، السؤال ٩٠"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٩٠" aria-expanded="false" aria-controls="arabq-a-90" data-answer="90"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-90" class="arabq-answer" hidden><span>الإجابة</span><p>الشجرتانِ: نائب فاعل مرفوع، وعلامة رفعه الألف لأنه مثنّى.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-91">
+<span class="arabq-number" aria-hidden="true">٩١</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-91">اشتريتُ حقيبةً <u>من جلدٍ</u>. ما المحلّ الإعرابي لما تحته خطّ إذا كان يصف الحقيبة؟</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="91" aria-label="حليته، السؤال ٩١"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٩١" aria-expanded="false" aria-controls="arabq-a-91" data-answer="91"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-91" class="arabq-answer" hidden><span>الإجابة</span><p>«من جلدٍ»: جارّ ومجرور، وشبه الجملة في محلّ نصب نعت لـ«حقيبةً».</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-92">
+<span class="arabq-number" aria-hidden="true">٩٢</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-92">ابتسمَ الطفلُ <u>ابتسامةً</u> واسعةً. أعرب وحدّد النوع.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="92" aria-label="حليته، السؤال ٩٢"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٩٢" aria-expanded="false" aria-controls="arabq-a-92" data-answer="92"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-92" class="arabq-answer" hidden><span>الإجابة</span><p>ابتسامةً: مفعول مطلق منصوب بالفتحة الظاهرة، مبيّن للنوع لأنه موصوف بـ«واسعةً».</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-93">
+<span class="arabq-number" aria-hidden="true">٩٣</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-93">زارَ أحمدُ القدسَ <u>ثمَّ الخليلَ</u>. أعرب ما تحته خطّ وبيّن المعنى.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="93" aria-label="حليته، السؤال ٩٣"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٩٣" aria-expanded="false" aria-controls="arabq-a-93" data-answer="93"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-93" class="arabq-answer" hidden><span>الإجابة</span><p>«ثمَّ»: حرف عطف يفيد الترتيب والتراخي. «الخليلَ»: اسم معطوف على «القدسَ» منصوب، وعلامة نصبه الفتحة الظاهرة.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-94">
+<span class="arabq-number" aria-hidden="true">٩٤</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-94">إنَّ الكتابَ <u>على الطاولةِ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="94" aria-label="حليته، السؤال ٩٤"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٩٤" aria-expanded="false" aria-controls="arabq-a-94" data-answer="94"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-94" class="arabq-answer" hidden><span>الإجابة</span><p>على: حرف جر. الطاولةِ: اسم مجرور وعلامة جرّه الكسرة. شبه الجملة من الجار والمجرور في محل رفع خبر إنّ.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-95">
+<span class="arabq-number" aria-hidden="true">٩٥</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-95">مررتُ <u>بالمُهندسينَ</u>.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="95" aria-label="حليته، السؤال ٩٥"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٩٥" aria-expanded="false" aria-controls="arabq-a-95" data-answer="95"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-95" class="arabq-answer" hidden><span>الإجابة</span><p>الباء: حرف جر. المهندسينَ: اسم مجرور بالباء، وعلامة جرّه الياء لأنه جمع مذكر سالم.</p></div></div></article><article class="arabq-item" aria-labelledby="arabq-q-96">
+<span class="arabq-number" aria-hidden="true">٩٦</span><div class="arabq-item-body">
+<p class="arabq-question" id="arabq-q-96">قرأَ <u>التلميذُ</u> القصّةَ.</p>
+<div class="arabq-item-actions"><label class="arabq-solved-label"><input type="checkbox" data-question="96" aria-label="حليته، السؤال ٩٦"><span>حليته</span><svg class="arabq-hundred" aria-hidden="true" viewBox="0 0 32 24" width="18" height="14"><g transform="rotate(-10 16 12)"><path d="M3 6l3-2v10m6-7c0-4 6-4 6 0v4c0 4-6 4-6 0zm10 0c0-4 6-4 6 0v4c0 4-6 4-6 0zM5 17h22m-16 3h15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></g></svg></label>
+<button type="button" class="arabq-toggle" aria-label="أظهر إجابة السؤال ٩٦" aria-expanded="false" aria-controls="arabq-a-96" data-answer="96"><span>أظهر الإجابة</span><span aria-hidden="true" class="arabq-toggle-mark">+</span></button></div>
+<div id="arabq-a-96" class="arabq-answer" hidden><span>الإجابة</span><p>التلميذُ: فاعل مرفوع، وعلامة رفعه الضمة الظاهرة.</p></div></div></article></div></section></div></div>
+<footer class="arabq-credit">تدريب مبني على حصص دورة تأسيس العربي وكراسة التأسيس والتمكين للأستاذ هاني مصطفى أبو القمصان.</footer></main><script>(() => {
+  'use strict';
+  const $ = (selector) => document.querySelector(selector);
+  const all = (selector) => Array.from(document.querySelectorAll(selector));
+  const boxes = all('input[data-question]');
+  const sections = all('button[data-section]');
+  const count = $('#solved-count');
+  const progress = $('#solved-progress');
+  const note = $('#save-note');
+  const fmt = new Intl.NumberFormat('ar-PS-u-nu-arab').format;
+  const key = 'arabic-foundation-quiz.solved.v1';
+  let active = '8';
+  let canSave = true;
+  const current = new Set();
+  function storageIssue() {
+    canSave = false;
+    note.textContent = 'لم يتمكّن المتصفّح من حفظ تقدّمك. التقدّم لهالزيارة فقط.';
+  }
+  try {
+    const loaded = JSON.parse(localStorage.getItem(key) || '[]');
+    if (Array.isArray(loaded)) for (const n of loaded) {
+      if (Number.isInteger(n) && n >= 1 && n <= boxes.length) current.add(n);
+    }
+  } catch { storageIssue(); }
+  function update() {
+    count.textContent = fmt(current.size);
+    progress.value = current.size;
+  }
+  function showAnswer(button, open) {
+    const n = button.dataset.answer;
+    document.getElementById('arabq-a-' + n).hidden = !open;
+    button.setAttribute('aria-expanded', String(open));
+    button.setAttribute('aria-label', `${open ? 'إخفاء' : 'أظهر'} إجابة السؤال ${fmt(Number(n))}`);
+    button.children[0].textContent = open ? 'إخفاء الإجابة' : 'أظهر الإجابة';
+    button.children[1].textContent = open ? '−' : '+';
+  }
+  for (const button of all('button[data-answer]')) {
+    button.addEventListener('click', () => showAnswer(button, button.getAttribute('aria-expanded') === 'false'));
+  }
+  for (const button of sections) {
+    button.addEventListener('click', () => {
+      const selected = button.dataset.section;
+      if (active === selected) return;
+      const old = document.getElementById('arabq-section-' + active);
+      for (const toggle of old.querySelectorAll('button[aria-expanded="true"]')) showAnswer(toggle, false);
+      active = selected;
+      for (const peer of sections) {
+        const on = peer === button;
+        peer.setAttribute('aria-pressed', String(on));
+        peer.querySelector('.arabq-dot').hidden = !on;
+        document.getElementById('arabq-section-' + peer.dataset.section).hidden = !on;
+      }
+    });
+  }
+  for (const box of boxes) {
+    const n = Number(box.dataset.question);
+    box.checked = current.has(n);
+    box.addEventListener('change', () => {
+      if (box.checked) current.add(n); else current.delete(n);
+      update();
+      if (canSave) {
+        try { localStorage.setItem(key, JSON.stringify(Array.from(current))); }
+        catch { storageIssue(); }
+      }
+    });
+  }
+  update();
+})();
+</script></body></html>
