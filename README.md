@@ -23,6 +23,10 @@ The whole quiz lives in one self-contained `index.html` file: no build step, no 
 - **Arabic-first UI**, RTL layout and Arabic-Indic numerals via `Intl.NumberFormat('ar-PS-u-nu-arab')`.
 - **Works offline** after the first load, on desktop and mobile.
 
+## Branding & Icons
+
+The repository ships its own icon set at the root: `favicon.svg`, `icon-32.png`, `icon-64.png`, `icon-128.png` and `apple-touch-icon.png`, all linked from `index.html`. A browser tab, a bookmark or a home-screen shortcut now shows the quiz mark instead of a blank default glyph.
+
 ## Tech Stack
 
 | Area | Stack |
@@ -62,7 +66,14 @@ Then visit <http://localhost:8000>. Progress is stored per browser, so each devi
 
 ```text
 arabic-foundation-quiz/
-└── index.html      # the whole quiz: markup, styles, questions and logic
+├── index.html            # the whole quiz: markup, styles, questions, logic
+├── favicon.svg           # vector tab icon
+├── icon-32.png           # 32x32 icon
+├── icon-64.png           # 64x64 icon
+├── icon-128.png          # 128x128 icon
+├── apple-touch-icon.png  # iOS home-screen icon
+├── README.md
+└── README.ar.md
 ```
 
 ## Author
@@ -76,3 +87,4 @@ arabic-foundation-quiz/
 ## License
 
 No license file is included in this repository. Ask the author before reusing the code.
+
